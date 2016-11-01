@@ -16,7 +16,7 @@
 #  -------------------------------------------------------------------------  #
 
 multiverse-configuration:
-  ==: com.onarandombox.MultiverseCore.MultiverseCoreConfiguration
+  ==: https://github.com/FiFi123Fica/MVConfig.wiki.git
   enforceaccess: 'false'
   prefixchat: 'false'
   teleportintercept: 'true'
